@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "initialization": "module",
+  "canvases": [
+    {
+      "id": "ton3gen-group",
+      "displayName": "Ton3GenGroup",
+      "description": "Ton3GenGroup project and team workspace"
+    }
+  ]
+}
